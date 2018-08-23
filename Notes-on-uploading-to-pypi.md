@@ -1,5 +1,6 @@
 ## python packaging notes
 
+# ensure you have updated version in setup.py
 ```
 pip install twine
 
