@@ -2,7 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Outline](#outline)
 - [Walkthrough](#walkthrough)
   - [Initializing the client](#initializing-the-client)
   - [Instantiate API model instances](#instantiate-api-model-instances)
@@ -18,18 +17,6 @@
 
 This page outlines the use of the `alosi` api models to populate course metadata for use in adaptivity modules.
 
-### Outline
-
-1. Initialize AlosiClient
-2. Define data sources
-3. Create data structures (e.g. dataframe, dictionary) for:
-    * collection
-    * activity
-    * kc
-    * activity_kc
-    * kc_kc
-4. Instantiate client objects with AlosiClient for items in data structures
-5. Update remote object state with `client.push()`
 
 ### Walkthrough
 

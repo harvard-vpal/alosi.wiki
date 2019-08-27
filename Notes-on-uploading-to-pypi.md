@@ -2,9 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [python packaging notes](#python-packaging-notes)
-  - [Ensure current working copy is the version/branch you want to upload:](#ensure-current-working-copy-is-the-versionbranch-you-want-to-upload)
-  - [Build distribution](#build-distribution)
+- [Ensure current working copy is the version/branch you want to upload:](#ensure-current-working-copy-is-the-versionbranch-you-want-to-upload)
+- [Build distribution](#build-distribution)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
