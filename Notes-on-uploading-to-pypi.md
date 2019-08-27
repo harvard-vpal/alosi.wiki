@@ -1,4 +1,14 @@
-## python packaging notes
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [python packaging notes](#python-packaging-notes)
+  - [Ensure current working copy is the version/branch you want to upload:](#ensure-current-working-copy-is-the-versionbranch-you-want-to-upload)
+  - [Build distribution](#build-distribution)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
 Assumes use of docker-based build enviornment with twine/setuptools_scm installed.
 
 ### Ensure current working copy is the version/branch you want to upload:
